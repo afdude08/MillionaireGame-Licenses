@@ -1,5 +1,7 @@
 {
-  "Revoked": [],
-  "Published": "2026-11-29T01:04:11.4384365Z",
-  "Signature": "fLJ\u002BSoEKXy1fy055Ll\u002ByZQaPDO/Oln4ZGXeU\u002Bva1PqUVB5iQdQHxaA3jflBUgFvO7\u002ByiG18xwOIwcB77IN4WuQ=="
+  "Revoked": [
+    5
+  ],
+  "Published": "2026-11-29T04:51:45.7585561Z",
+  "Signature": "cndKOEcze4r1myjRQgyhdVBlHJDOQJ0Qo9Hs0AKv/COyX9o6VJhQxdm1b4HpJmGUKeDDJBvpG\u002BKsGROx36iCQQ=="
 }
